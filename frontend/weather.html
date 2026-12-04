@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Monitoring | Supply Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-layout">
+    <aside class="sidebar">
+        <h2>SI <span>Intelligence</span></h2>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="inventory.html">Inventory</a>
+            <a href="prediction.html">AI Prediction</a>
+            <a class="active" href="weather.html">Weather</a>
+            <a href="alerts.html">Alerts</a>
+            <a href="index.html">Logout</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div>
+                <h1>Weather Monitoring</h1>
+                <p>Environmental information for supply planning</p>
+            </div>
+        </header>
+
+        <div class="panel">
+            <h3>Weather Information</h3>
+            <div id="weatherDetails">
+                Loading weather data...
+            </div>
+            <button onclick="loadWeather()">Refresh Weather</button>
+        </div>
+
+        <div class="panel">
+            <h3>Official Weather Resources</h3>
+            <p>Access official Indian Meteorological Department information.</p>
+            <a class="text-link" href="https://mausam.imd.gov.in/" target="_blank" rel="noopener">
+                India Meteorological Department (IMD) →
+            </a>
+        </div>
+
+        <div class="panel">
+            <h3>Weather Impact</h3>
+            <div id="weatherImpact">
+                Weather impact information will appear here.
+            </div>
+        </div>
+    </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
