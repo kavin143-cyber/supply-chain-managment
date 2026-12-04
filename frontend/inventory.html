@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory | Supply Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-layout">
+    <aside class="sidebar">
+        <h2>SI <span>Intelligence</span></h2>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a class="active" href="inventory.html">Inventory</a>
+            <a href="prediction.html">AI Prediction</a>
+            <a href="weather.html">Weather</a>
+            <a href="alerts.html">Alerts</a>
+            <a href="index.html">Logout</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div>
+                <h1>Inventory Management</h1>
+                <p>Monitor and update essential resource stocks</p>
+            </div>
+        </header>
+
+        <div class="panel">
+            <h3>Update Inventory</h3>
+            <form id="stockForm" class="form-grid">
+                <div>
+                    <label>Resource</label>
+                    <select id="resource" required>
+                        <option value="Food">Food</option>
+                        <option value="Medicine">Medicine</option>
+                        <option value="Fuel">Fuel</option>
+                        <option value="Water">Water</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Current Stock</label>
+                    <input type="number" id="stock" min="0" required>
+                </div>
+
+                <div>
+                    <label>Daily Consumption</label>
+                    <input type="number" id="consumption" min="0" step="0.1" required>
+                </div>
+
+                <div>
+                    <label>Minimum Stock Level</label>
+                    <input type="number" id="minimum" min="0" required>
+                </div>
+
+                <button type="submit">Update Stock</button>
+            </form>
+            <p id="stockMessage"></p>
+        </div>
+
+        <div class="panel">
+            <h3>Current Inventory</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Resource</th>
+                            <th>Current Stock</th>
+                            <th>Daily Consumption</th>
+                            <th>Minimum Stock</th>
+                            <th>Status</th>
+                            <th>Days Remaining</th>
+                        </tr>
+                    </thead>
+                    <tbody id="inventoryTable"></tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
