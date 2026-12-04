@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prediction | Supply Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-layout">
+    <aside class="sidebar">
+        <h2>SI <span>Intelligence</span></h2>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="inventory.html">Inventory</a>
+            <a class="active" href="prediction.html">AI Prediction</a>
+            <a href="weather.html">Weather</a>
+            <a href="alerts.html">Alerts</a>
+            <a href="index.html">Logout</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div>
+                <h1>AI Demand Forecasting</h1>
+                <p>Analyze stock levels and estimate future requirements</p>
+            </div>
+        </header>
+
+        <div class="panel">
+            <h3>Generate Demand Forecast</h3>
+            <p>Select a resource to analyze its estimated requirements.</p>
+
+            <div class="form-grid">
+                <div>
+                    <label>Select Resource</label>
+                    <select id="predictionResource">
+                        <option>Food</option>
+                        <option>Medicine</option>
+                        <option>Fuel</option>
+                        <option>Water</option>
+                    </select>
+                </div>
+                <div>
+                    <label>Forecast Period</label>
+                    <select id="forecastDays">
+                        <option value="7">7 Days</option>
+                        <option value="15">15 Days</option>
+                        <option value="30">30 Days</option>
+                    </select>
+                </div>
+                <button onclick="generatePrediction()">Generate Prediction</button>
+            </div>
+        </div>
+
+        <div class="panel">
+            <h3>Prediction Results</h3>
+            <div id="predictionResult">
+                <p>Select a resource and generate a forecast.</p>
+            </div>
+        </div>
+
+        <div class="panel">
+            <h3>AI Recommendations</h3>
+            <div id="predictionRecommendations"></div>
+        </div>
+    </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
