@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Supply Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="app-layout">
+
+    <aside class="sidebar">
+        <h2>SI <span>Intelligence</span></h2>
+
+        <nav>
+            <a class="active" href="dashboard.html">Dashboard</a>
+            <a href="inventory.html">Inventory</a>
+            <a href="prediction.html">AI Prediction</a>
+            <a href="weather.html">Weather</a>
+            <a href="alerts.html">Alerts</a>
+            <a href="index.html">Logout</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            Supply Intelligence<br>
+            <small>Management System</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Supply Dashboard</h1>
+                <p>Monitor resources and supply operations</p>
+            </div>
+            <div class="status-badge">SYSTEM ONLINE</div>
+        </header>
+
+        <section class="welcome-section">
+            <div>
+                <h2>Operations Overview</h2>
+                <p>Welcome to your intelligent supply management platform.</p>
+            </div>
+            <div id="currentDate"></div>
+        </section>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <p>Total Locations</p>
+                <h2 id="locationCount">--</h2>
+                <span>Registered locations</span>
+            </div>
+
+            <div class="stat-card">
+                <p>Inventory Items</p>
+                <h2 id="itemCount">--</h2>
+                <span>Tracked resources</span>
+            </div>
+
+            <div class="stat-card">
+                <p>Low Stock Items</p>
+                <h2 id="lowStockCount">--</h2>
+                <span>Require attention</span>
+            </div>
+
+            <div class="stat-card">
+                <p>Active Alerts</p>
+                <h2 id="alertCount">--</h2>
+                <span>System notifications</span>
+            </div>
+        </section>
+
+        <section class="content-grid">
+
+            <div class="panel map-panel">
+                <div class="panel-header">
+                    <div>
+                        <h3>Supply Location Map</h3>
+                        <p>Demo relief distribution locations</p>
+                    </div>
+                    <span class="live-label">DEMO MAP</span>
+                </div>
+                <div id="supplyMap"></div>
+                <p class="map-note">Select a marker to view its demo location details.</p>
+            </div>
+
+            <div class="panel">
+                <div class="panel-header">
+                    <div>
+                        <h3>Inventory Distribution</h3>
+                        <p>Current stock overview</p>
+                    </div>
+                </div>
+                <canvas id="inventoryChart"></canvas>
+            </div>
+
+        </section>
+
+        <section class="content-grid">
+
+            <div class="panel">
+                <h3>Current Weather</h3>
+                <div id="weatherSummary">
+                    <p>Weather information is loading...</p>
+                </div>
+                <a href="weather.html" class="text-link">View Weather Details →</a>
+            </div>
+
+            <div class="panel">
+                <h3>Road Condition Monitoring</h3>
+                <div id="roadSummary">
+                    Loading road status...
+                </div>
+                <small>Illustrative demo data, not live road reports.</small>
+            </div>
+
+        </section>
+
+        <section class="content-grid">
+
+            <div class="panel">
+                <h3>AI Recommendations</h3>
+                <div id="recommendations">
+                    Loading recommendations...
+                </div>
+            </div>
+
+            <div class="panel">
+                <h3>Recent Alerts</h3>
+                <div id="recentAlerts">
+                    Loading alerts...
+                </div>
+                <a href="alerts.html" class="text-link">View All Alerts →</a>
+            </div>
+
+        </section>
+
+        <footer class="main-footer">
+            Supply Intelligence © 2026 | AI Supply Management Platform
+        </footer>
+
+    </main>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
