@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alerts | Supply Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-layout">
+    <aside class="sidebar">
+        <h2>SI <span>Intelligence</span></h2>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="inventory.html">Inventory</a>
+            <a href="prediction.html">AI Prediction</a>
+            <a href="weather.html">Weather</a>
+            <a class="active" href="alerts.html">Alerts</a>
+            <a href="index.html">Logout</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div>
+                <h1>System Alerts</h1>
+                <p>Monitor inventory and supply notifications</p>
+            </div>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <p>Total Alerts</p>
+                <h2 id="totalAlerts">--</h2>
+            </div>
+            <div class="stat-card">
+                <p>Critical Alerts</p>
+                <h2 id="criticalAlerts">--</h2>
+            </div>
+        </div>
+
+        <div class="panel">
+            <h3>All Notifications</h3>
+            <div id="alertsList">Loading alerts...</div>
+        </div>
+
+        <div class="panel">
+            <h3>Road Condition Status</h3>
+            <div id="roadAlerts">Loading road information...</div>
+            <small>Demo road condition records; not connected to live road sensors.</small>
+        </div>
+    </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
